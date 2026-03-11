@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Document</title>
+          <script>
+              function bodyload()
+              {
+              let btn=document.createElement("button");
+              btn.innerHTML="Insert";
+              btn.addEventListener("click",()=>{
+                 document.write("Record Inserted:");   
+              }) 
+              document.getElementById("container").appendChild(btn);     
+              }
+          </script>
+          <style>
+           button{
+            width: 200px;
+            font-size: 20px;
+            text-align: center;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            background-color:rgb(2, 119, 123);
+            margin: 10px;
+            box-shadow: 2px 3px 5px 3px gray;
+            font-family: Arial;
+            cursor: pointer;
+            color:crimson;
+            font-weight: 500;
+           }
+          </style>
+</head>
+<body onload="bodyload()">
+     <div id="container">
+
+     </div>     
+</body>
+</html>
